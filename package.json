@@ -1,0 +1,9 @@
+{
+  "name": "repeater-bot-moliw",
+  "version": "1.0.0",
+  "description": "Telegram Repeater Bot by moliw",
+  "main": "api/webhook.js",
+  "engines": {
+    "node": "18.x"
+  }
+}
