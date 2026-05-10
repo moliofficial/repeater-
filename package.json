@@ -4,6 +4,6 @@
   "description": "Telegram Repeater Bot by moliw",
   "main": "api/webhook.js",
   "engines": {
-    "node": "18.x"
+    "node": "24.x"
   }
 }
